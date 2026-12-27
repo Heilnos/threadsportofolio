@@ -1,2 +1,0 @@
-# threadsportofolio
-Aplikasi Auto Frame
